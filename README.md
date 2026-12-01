@@ -1,3 +1,16 @@
+> # ⛔ 本仓库已废弃 / DEPRECATED
+>
+> **本仓库已停止维护，功能已合并到新的正式仓库 [StarRealm](https://github.com/ChaosSurvivalProject/StarRealm)。**
+>
+> StarRealm 将 nation-realm（国家/领土/经济/外交/NPC）与 ImprovedFactions（阵营/职位/邀请/能量/领地成本）深度融合为一个 Purpur 1.21.11 / Java 21 插件 + Fabric 1.21.11 客户端，并升级了协议、修复了若干缺陷。请使用新仓库，本仓库不再接受新功能与 PR。
+>
+> - 🆕 新仓库：**https://github.com/ChaosSurvivalProject/StarRealm**
+> - 📦 可下载生成物：新仓库 Releases（`starrealm.jar` 服务端 + `starrealm-fabric-1.0.0.jar` 客户端）
+> - 📖 迁移说明：新仓库 README「迁移说明」章节
+
+
+---
+
 > ## 星穹旅驿出品 · Chaos Survival Project
 > 
 > 本插件/模组由 **星穹旅驿（Chaos Survival Project）** 团队开发维护。
